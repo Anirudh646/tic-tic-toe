@@ -1,0 +1,36 @@
+
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: lightblue;
+}
+
+h1 {
+    color: darkblue;
+}
+
+.game {
+    width: 306px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+}
+
+.game div {
+    height: 100px;
+    border: 2px solid black;
+    background-color: white;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+button {
+    padding: 10px 25px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
